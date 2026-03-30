@@ -25,7 +25,7 @@ Configuración
 Crear archivo .env con las credenciales necesarias:
 
 BASE_URL=https://api.ejemplo.com
-PUBLIC_KEY=xxxxxxxx
+LLAVE_PUBLICA=xxxxxxxx
 LLAVE_PRIVADA=xxxxxxxx
 Ejecución de pruebas
 
@@ -61,8 +61,8 @@ pytest --html=report.html
 Genera un reporte visual con el resultado de las pruebas.
 
 Externalización de configuración (.env)
-🚀 Tecnologías utilizadas
-Python 3.10
+Tecnologías utilizadas
+Python 3.11
 Pytest
 Requests
 JSON
